@@ -1,0 +1,5 @@
+mcp
+openai
+python-dotenv
+pydantic
+pipecat-ai[deepgram,local]
